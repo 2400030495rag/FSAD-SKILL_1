@@ -1,0 +1,11 @@
+0000000000000000000000000000000000000000 a869d4ef92355e69e36c3b335fdc09a6d3f156f9 tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773474950 +0530	commit (initial): Initial project files added
+a869d4ef92355e69e36c3b335fdc09a6d3f156f9 0000000000000000000000000000000000000000 tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773475215 +0530	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 a869d4ef92355e69e36c3b335fdc09a6d3f156f9 tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773475215 +0530	Branch: renamed refs/heads/master to refs/heads/main
+a869d4ef92355e69e36c3b335fdc09a6d3f156f9 a869d4ef92355e69e36c3b335fdc09a6d3f156f9 tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773475398 +0530	checkout: moving from main to feature-update
+a869d4ef92355e69e36c3b335fdc09a6d3f156f9 d0c99c99bcaedb353d972098fd0df29f9190bcde tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773475447 +0530	commit: Added feature update
+d0c99c99bcaedb353d972098fd0df29f9190bcde a869d4ef92355e69e36c3b335fdc09a6d3f156f9 tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773475471 +0530	checkout: moving from feature-update to main
+a869d4ef92355e69e36c3b335fdc09a6d3f156f9 a869d4ef92355e69e36c3b335fdc09a6d3f156f9 tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773475484 +0530	checkout: moving from main to bug-fix
+a869d4ef92355e69e36c3b335fdc09a6d3f156f9 cf3aedc11a6eb3bfc03c65657ac54a1dc4e8ae54 tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773475529 +0530	commit: Bug fix applied
+cf3aedc11a6eb3bfc03c65657ac54a1dc4e8ae54 a869d4ef92355e69e36c3b335fdc09a6d3f156f9 tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773475540 +0530	checkout: moving from bug-fix to main
+a869d4ef92355e69e36c3b335fdc09a6d3f156f9 d0c99c99bcaedb353d972098fd0df29f9190bcde tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773475554 +0530	merge feature-update: Fast-forward
+d0c99c99bcaedb353d972098fd0df29f9190bcde f65b4684ef7edde05ab3e54b341769c11fc730f7 tammanavijaykumar <tammanavijaykumar24@gmail.com> 1773475562 +0530	merge bug-fix: Merge made by the 'ort' strategy.
